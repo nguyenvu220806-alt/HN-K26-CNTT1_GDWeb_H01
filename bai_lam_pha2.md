@@ -1,11 +1,11 @@
 # BÀI LÀM PHA 2 – HACKATHON 01
 
 - **Mã đề:** 12
-- **Họ tên:**
-- **Lớp:**
-- **Link repository:**
-- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):**
-- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
+- **Họ tên:** Nguyễn Hồng 
+- **Lớp:** CNTT1
+- **Link repository:** https://github.com/nguyenvu220806-alt/HN-K26-CNTT1_GDWeb_H01/tree/main
+- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):** Claude
+- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:** https://claude.ai/share/01709514-a2e2-4cf7-9e18-304f5f491aac
 
 ## 4.7. Responsive mobile-first
 
